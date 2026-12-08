@@ -6,7 +6,12 @@
 
 ## Требования
 
-- Библиотеки ....
+- Библиотеки:
+- pillow
+- matplotlib
+- numpy
+
+
 
 ## Установка
 
@@ -16,6 +21,12 @@
 
 ```bash
 python -m pip install -r requirements.txt
+```
+
+4. Написать в консоле:
+
+```bash
+python python3 main.py
 ```
 
 ## Автор
